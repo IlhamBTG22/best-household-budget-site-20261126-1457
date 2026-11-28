@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestLedger — Household Budget</title>
+<meta name="description" content="NestLedger is a household budget planner that runs entirely in your browser: dashboard charts, transactions, monthly category budgets, savings goals and recurring bills.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <div>
+        <p class="brand-name">NestLedger</p>
+        <p class="brand-tag">Household budget</p>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budget" data-route="budget">Budget</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/bills" data-route="bills">Bills</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+    </nav>
+
+    <div class="monthbox">
+      <p class="monthbox-label">Viewing month</p>
+      <div class="monthbox-row">
+        <button type="button" id="month-prev" aria-label="Previous month">&larr;</button>
+        <span id="month-label">—</span>
+        <button type="button" id="month-next" aria-label="Next month">&rarr;</button>
+      </div>
+    </div>
+
+    <div class="side-foot">
+      <p>Your figures stay in this browser (local storage). Sample household data is loaded so you can explore — reset it any time in Settings.</p>
+    </div>
+  </aside>
+
+  <main class="main" id="view" tabindex="-1">
+    <p class="loading">Loading your ledger…</p>
+  </main>
+</div>
+
+<noscript><p style="padding:1rem">NestLedger needs JavaScript: the whole budget is computed and stored in your browser.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
